@@ -8,150 +8,94 @@
    
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Georama:wght@400;600&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Jersey+10&display=swap" rel="stylesheet">
 
     <link rel="stylesheet" href="style.css">  
 </head>
 <body>
-    <header class="primary-header nav-border">
-        <section class="container">
-            <div class="nav-wrap">
-                <a class="name-style fs-subheading" href="#">laurence jang</a>
-                <button class="nav-toggle" aria-controls="primary-nav" aria-expanded="false">
-                    <img class="icon-burger" src="images/icon-burger.svg">
-                    <img class="icon-close" src="images/icon-close.svg">
-                    <span class="visually-hidden">Menu</span>
-                </button>
-                <nav class="primary-nav" id="primary-nav">
-                    <ul role="list" class="nav-list">
-                        <li><a href="#">home</a></li>
-                        <li><a href="works.html">works</a></li>
-                        <li><a href="about-me.html">about me</a></li>
-                        <li><a href="contact.html">contact</a></li>
-                    </ul>
-                </nav>
-            </div>
-        </section>
-    </header>
-
     <main>
-        <section class="container padding-block-med">
-            <div class="even-columns">
-                <div class="flow">
-                    <h1 class="fs-primary-heading fw-semibold">Hi, I'm Laurence!</h1>
-                    <p>I'm a second year student at University of Toronto Scarborough, studying computer science,
-                        city studies, and Geographic Information Science. What that really means is having 
-                        a strange affinity for data, libraries, and web-based video games, all three of which you can 
-                        see displayed here.
-                    </p>
-                    <button class="button-accent">contact</button>
+        <section>
+            <div class="border border-bottom title-header">
+                <div class="horizontal-lines"></div>
+                <p id="hello" class="horizontal-padding">Hello!</p>
+                <div class="horizontal-lines"></div>
+            </div>
+            <div class="container title-grid border">
+                <div class="vertical-center">
+                    <h1>Laurence Jang</h1>
+                    <p>is a tired fourth year student at UTSC (studying cities, GIS, and statistics) who dabbles in many things and isn't particularly good at any of them.</p>
                 </div>
-                <div class="img-profile">
+                <div class="vertical-center">
                     <img src="images/tester.png" alt="pixel profile picture">
                 </div>
             </div>
         </section>
-
-        <section class="container padding-block-med">
-            <div class="flow">
-                <div class="nav-wrap">
-                    <h2 class="fs-primary-heading name-style">projects</h2>
-                    <button class="button-accent">view all -></button>
-                </div>
-                <div class="grid">
-                    <section>
-                        <img src="">
-                        <div class="description flow" style="--flow-spacer: 1em">
-                            <h3 class="fs-subheading">Excel Web Tools</h3>
-                            <p>Some tools for something more efficient than ctrl-c ctrl-v.</p>
-                            <a href="pages/excel-web-tools.html">
-                                <button class="button-accent">read more -></button>
-                            </a>
-                        </div>
-                    </section>
-                    <section>
-                        <img src="">
-                        <div class="description flow" style="--flow-spacer: 1em">
-                            <h3 class="fs-subheading">Portfolio Site</h3>
-                            <p>What you're looking at now.</p>
-                            <a href="https://github.com/krakenattacken/krakenattacken.github.io" target="_blank" rel="noopener noreferrer">
-                                <button class="button-accent">read more -></button>
-                            </a>
-                        </div>
-                    </section>
-                    <section>
-                        <img src="" alt="">
-                        <div class="description flow" style="--flow-spacer: 1em">
-                            <h3 class="fs-subheading"></h3>
-                            <p></p>
-                            <a href="" target="_blank" rel="noopener noreferrer">
-                                <button class="button-accent">read more -></button>
-                            </a>
-                        </div>
-                    </section>
-                </div>
+        <section>
+            <div class="content-header border border-bottom">
+                <nav class="content-menu">
+                    <ul>
+                        <li><button data-target="maps" class="horizontal-padding" type="button">Maps</button></li>
+                        <li><button data-target="in-progress" class="horizontal-padding" type="button">In Progress...</button></li>
+                    </ul>
+                </nav>
             </div>
-        </section>
-
-        <section class="container padding-block-med">
-            <div class="flow">
-                <h2 class="fs-primary-heading name-style">about me</h2>
-                <div class="even-columns">
-                    <div>
-                        <p>
-                            Hi, I'm Laurence!<br/><br/>
-                            I'm a second year student at University of Toronto Scarborough, majoring in computer science and
-                            city studies, with a minor in Geographic Information Science.
-                            
-                        </p>
-                        <a href="about-me.html"><button class="button-accent">read more -></button></a>
-                    </div>
-                    <div>
-                        <img src="images/tester.png" alt="pixel profile picture">
+            <div id="content" class="container border checkerboard">
+                <div id="maps" class="content-pane">
+                    <ul class="carousel">
+                        <li>
+                            <div class="border border-bottom bg-white item-header">
+                                <div>Toronto Public Libraries Map</div>
+                                <div class="item-header-controls">
+                                    <p>-</p>
+                                    <p>o</p>
+                                    <p>x</p>
+                                </div>
+                            </div>
+                            <div class="border bg-white content-temp">
+                                <div class="grid">
+                                    <img src="images/polygon-select.png">
+                                    <img src="images/rectangle-select.png">
+                                    <img src="images/eraser.png">
+                                    <img src="images/bucket.png">
+                                    <img src="images/eyedropper.png">
+                                    <img src="images/magnify.png">
+                                    <img src="images/pencil.png">
+                                    <img src="images/brush.png">
+                                    <img src="images/spray.png">
+                                    <img src="images/text.png">
+                                    <img src="images/line.png">
+                                    <img src="images/squiggle.png">
+                                    <img src="images/rectangle.png">
+                                    <img src="images/polygon.png">
+                                    <img src="images/oval.png">
+                                    <img src="images/round.png">
+                                </div>
+                                <div class="horizontal-padding vertical-center">
+                                    <a href="https://krakenattacken.github.io/toronto-public-libraries/" target="_blank"><img src="images/tpl-map.PNG"/></a>
+                                </div>
+                            </div>
+                            <div class="spacer"></div>
+                        </li>
+                    </ul>
+                </div>
+                <div id="in-progress" class="content-pane">
+                    <div class="border bg-white container">
+                        <p>Nothing to see here...</p>
                     </div>
                 </div>
             </div>
         </section>
-
-        <section class="container padding-block-med">
-            <div class="flow">
-                <h2 class="name-style fs-primary-heading">contact me</h2>
-                    <div>
-                        <p>Reach out if you're looking for a dev (looking for internships for Summer 2024!), have
-                            a question, or just want to chat.</p>
-                            <a href=""><button class="button-accent">contact!</button></a>
-
-                    </div>
-                </div>
+        <section>
+            <div class="border title-header">
+                <div class="horizontal-lines"></div>
+                <p class="horizontal-padding">Fun Fact!</p>
+                <div class="horizontal-lines"></div>
+            </div>
+            <div class="container border-bottom">
+                <p id="fact">Did you know that :fact:?</p>
             </div>
         </section>
     </main>
-
-    <footer class="footer">
-        <section class="container padding-block-med">
-            <div class="even-columns">
-                <div>
-                    <p class="name-style">laurence jang</p>
-                    <ul class="social-list" role="list" aria-label="social links">
-                        <li><a aria-label="github" href="https://github.com/krakenattacken" target="_blank" rel="noopener noreferrer">
-                            <svg class="social-icon">
-                                <use xlink:href="images/social-icons.svg#github"></use>
-                            </svg></a>
-                        </li>
-                        <li><a aria-label="linkedin" href="">
-                            <svg class="social-icon">
-                            <use xlink:href="images/social-icons.svg#linkedin"></use>
-                        </svg></a></li>
-                    </ul>
-                </div>
-                <div>
-
-                </div>
-            </div>
-            <p style="text-align: center;">© 2023 Laurence Jang.</p>
-        </section>
-    </footer>
-    <script src="main.js"></script>  
 </body>
-
+<script src="main.js"></script>
 </html>
